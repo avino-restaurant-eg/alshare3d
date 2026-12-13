@@ -7,8 +7,8 @@
 <meta name="description" content="ع الشارع — بائع متجول في شوارع القاهرة. امشِ في الحواري، اشترِ من الجملة، بيع للناس، وخد ميكروباص.">
 <title>ع الشارع</title>
 <link rel="manifest" href="manifest.webmanifest">
-<link rel="icon" href="icon-192.png">
-<link rel="apple-touch-icon" href="icon-192.png">
+<link rel="icon" href="icon.svg">
+<link rel="apple-touch-icon" href="icon.svg">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
@@ -209,5 +209,8 @@ html,body{margin:0;height:100%;overflow:hidden;background:#0a0c10;color:var(--tx
   </div>
 </div>
 <script type="module" src="app.js"></script>
+<script>
+if ('serviceWorker' in navigator) { window.addEventListener('load', () => navigator.serviceWorker.register('sw.js').catch(() => {})); }
+</script>
 </body>
 </html>
