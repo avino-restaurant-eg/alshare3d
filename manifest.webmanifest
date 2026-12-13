@@ -1,0 +1,35 @@
+{
+  "id": "/",
+  "name": "ع الشارع — بائع في شوارع القاهرة",
+  "short_name": "ع الشارع",
+  "description": "بائع متجول في حارة مصرية: اشتري من الجملة، بيع للناس، خد مهمات، واركب الميكروباص.",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "./",
+  "scope": "./",
+  "display": "fullscreen",
+  "display_override": [
+    "fullscreen",
+    "standalone"
+  ],
+  "orientation": "any",
+  "background_color": "#0a0c10",
+  "theme_color": "#0d1016",
+  "categories": [
+    "games"
+  ],
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "maskable"
+    }
+  ]
+}
